@@ -1,9 +1,15 @@
+﻿
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  allowedDevOrigins: [
+    "192.168.18.7",
+    "sim-retreat-letter-boss.trycloudflare.com",
+  ],
+
   cacheComponents: true,
   partialPrefetching: true,
+
   turbopack: {
     rules: {
       "*.css": {
@@ -15,3 +21,7 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
+
+
+
+
